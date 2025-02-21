@@ -1,0 +1,12 @@
+{
+  "cmake.sourceDirectory": "C:/Users/Universal/OneDrive/Desktop/share/shrine/linux/runner",
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
+}
